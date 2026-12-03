@@ -1,0 +1,24 @@
+/* Mia Chiumiento site: clean, data-driven, white background with a navy accent */
+:root { --navy: #1f3a5f; --ink: #1c2430; --muted: #5a6575; --line: #dde2ea; --bg: #ffffff; --tint: #f4f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+header { border-bottom: 1px solid var(--line); }
+.bar { max-width: 860px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.brand { font-weight: 700; color: var(--navy); text-decoration: none; font-size: 1.1rem; }
+nav a { margin-left: 18px; color: var(--muted); text-decoration: none; font-size: 0.98rem; padding-bottom: 3px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--navy); border-bottom: 2px solid var(--navy); }
+main { max-width: 860px; margin: 0 auto; padding: 40px 24px 64px; }
+h1 { font-size: 2.2rem; line-height: 1.2; color: var(--navy); margin: 0 0 12px; }
+h2 { font-size: 1.35rem; color: var(--navy); margin-top: 40px; }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; }
+.btn { display: inline-block; margin: 8px 12px 8px 0; padding: 10px 18px; background: var(--navy); color: #fff; text-decoration: none; border-radius: 6px; }
+.btn.alt { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+.card { background: var(--tint); border: 1px solid var(--line); border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+.note { font-size: 0.9rem; color: var(--muted); }
+figure { margin: 24px 0; }
+figure img { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 8px; }
+ul { padding-left: 20px; }
+li { margin-bottom: 6px; }
+footer { border-top: 1px solid var(--line); text-align: center; font-size: 0.88rem; color: var(--muted); padding: 22px; }
+a { color: var(--navy); }
